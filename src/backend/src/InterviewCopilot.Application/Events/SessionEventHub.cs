@@ -81,7 +81,7 @@ public sealed class SessionEventHub : ISessionEventPublisher
 
     private sealed class SessionChannel
     {
-        private readonly object _gate = new();
+        private readonly Lock _gate = new();
         private readonly List<SessionEventSubscription> _subscribers = [];
         private long _lastId;
 
