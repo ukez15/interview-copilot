@@ -248,7 +248,7 @@ public class Wave3ContractTests
     private static async Task DrainAsync(AnswerGenerator generator, AnswerRequest request)
     {
         var (_, tokens) = await generator.GenerateAsync(request, Ct);
-        await foreach (var token in tokens)
+        await foreach (var token in tokens.WithCancellation(Ct))
         {
             _ = token;
         }
