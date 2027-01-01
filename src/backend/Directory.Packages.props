@@ -9,6 +9,8 @@
   <ItemGroup Label="Security pins (transitive)">
     <!-- GHSA-qhrr-8q5h-9q3h: < 2.5.303 vulnerable. Pulled in by Aspire.Hosting (dev-only AppHost). -->
     <PackageVersion Include="MessagePack" Version="2.5.307" />
+    <!-- GHSA-r5w3-c3gf-w53h: < 18.1.2 vulnerable. Pulled in by Aspire.Hosting (dev-only AppHost). -->
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
   <ItemGroup Label="Analyzers / build">
