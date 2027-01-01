@@ -7,3 +7,8 @@ packages:
 onlyBuiltDependencies:
   - electron
   - esbuild
+
+# Security pins for transitive dependencies (exact versions; remove once the parent updates).
+overrides:
+  # web-ext > @devicefarmer/adbkit pulls node-forge 1.4.4, which has many high advisories (dev-only).
+  node-forge: 1.7.0
