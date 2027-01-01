@@ -59,6 +59,8 @@ jobs:
           fail-on-severity: high
           # MIT project: block copyleft licences that would conflict with distribution.
           deny-licenses: GPL-2.0, GPL-3.0, AGPL-3.0
+          # Dual-licensed "BSD-3-Clause OR GPL-2.0"; we use it under BSD-3-Clause.
+          allow-dependencies-licenses: pkg:npm/node-forge
 
   vulnerabilities:
     # dependency review only sees what a PR changes; this re-checks everything already in the lockfiles,
